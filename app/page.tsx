@@ -202,7 +202,7 @@ export default function NurAlamPortfolio() {
         "Turns API errors and anomalies into AI-generated alerts, visible in a real-time dashboard.",
       badge: "AI Monitoring",
       github: "https://github.com/NurAlam114/api-monitor",
-      drive: "https://drive.google.com/file/d/1Ou4DqTlrs13FmvfLCWygHLCFGvdFjH8S/view?usp=sharing",
+      drive: "https://drive.google.com/file/d/1OOsNMj_jw-YZz9HmPvTyAkK4HpKXiIGH/view?usp=sharing",
     },
   ];
 
