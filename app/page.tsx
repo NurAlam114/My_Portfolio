@@ -174,6 +174,16 @@ export default function NurAlamPortfolio() {
   const automationProjects: Project[] = [
     // video: public/videos/ ফোল্ডারে mp4 রেখে "/videos/file.mp4" লেখো, অথবা youtube: "https://..." বা drive: "https://..." দাও।
     {
+      title: "FoxBiz — AI Automation SaaS for Online Shops",
+      tools: ["n8n", "AI Agents", "Meta Graph API", "WhatsApp API", "Google Sheets"],
+      description:
+        "A live SaaS product under Data Dynamic IT that answers customers and takes orders automatically on Facebook, Instagram, and WhatsApp. It replies in Bangla by default, sends price-wise product photos, collects order details, and sends complaints straight to the shop owner by email and dashboard notification.",
+      result:
+        "Live product with a shop-owner dashboard for orders and complaints, automated replies, and order tracking — no manual inbox handling.",
+      badge: "SaaS Product",
+      drive: "https://drive.google.com/file/d/1ebaRU8fbeJYqnENrtSeZDq_wChx5Nz_p/view?usp=sharing",
+    },
+    {
       title: "AI Sales Assistant for Facebook & Messenger",
       tools: ["n8n", "Google Gemini", "Meta Graph API", "Google Sheets"],
       description:
